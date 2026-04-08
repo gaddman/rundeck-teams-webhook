@@ -107,13 +107,6 @@ rundeckPlugin(NotificationPlugin) {
                 weight: "Bolder",
                 size: "Medium",
                 wrap: true
-              ],
-              [
-                type: "TextBlock",
-                text: exec.job.description ?: "",
-                isSubtle: true,
-                wrap: true,
-                spacing: "Small"
               ]
             ] + factSetItems
           ]
